@@ -1,4 +1,4 @@
- const stripe = require("stripe")("sk_test_51OTjRXSIxqi220Sy6VDFwgMnjylgB4L5ald2Hqg0gHRleFPrHTOKbbqreQOnjLtkT1cf9PAgizaLweCLmSDIJ1md00DSRgSEgJ"); // Your secret key
+ const stripe = require("stripe") // Your secret key
 const Order = require("../../models/Order");
 const Cart = require("../../models/Cart");
 const Product = require("../../models/Product");
